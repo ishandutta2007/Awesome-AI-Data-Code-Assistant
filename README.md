@@ -142,20 +142,17 @@ A curated list of the best open-source AI data & code assistants, IDE coding cop
 
 ## SaaS / Hosted Platforms
 
+### Sector Overview & Market Dynamics
 
+The global AI coding and data assistant market is estimated at **$8.4B–$11.2B in 2026** (within a broader $7B–$18.6B enterprise AI assistant market), growing at ~25%–31% CAGR. The sector exhibits a **hybrid structure**: foundational models and enterprise distribution are **concentrated** among major hyperscalers and incumbents (Microsoft/GitHub, Google, Databricks, Snowflake), while the application and agentic IDE layer remains **moderately fragmented**, with fast-growing challengers like Cursor and Windsurf capturing significant developer mindshare.
 
-* [Databricks Assistant](https://databricks.com) - Context-aware AI assistant integrated across Databricks notebooks, SQL editor, and Unity Catalog for generating SQL/Python code, fixing errors, and explaining tables.
-
-* [GitHub Copilot](https://github.com) - Industry-leading AI pair programmer and coding agent offering inline autocomplete, multi-file edits, PR summaries, and CLI assistance across major IDEs.
-
-* [Cursor](https://cursor.com) - AI-first code editor built on VS Code featuring Composer multi-file agents, Tab predictive edits, codebase indexing, and MCP integration.
-
-* [Windsurf (Codeium)](https://windsurf.com) - Agentic IDE featuring Cascade deep codebase awareness, multi-file editing, terminal command execution, and real-time collaborative flows.
-
-* [Hex Magic](https://hex.tech) - AI data workspace assistant embedded in Hex notebooks for generating SQL/Python cells, building charts, debugging queries, and documenting analyses.
-
-* [Snowflake Cortex / Snowflake Copilot](https://snowflake.com) - LLM-powered assistant inside Snowflake Snowsight that translates natural-language questions into SQL queries and helps refine data transformations.
-
-* [Deepnote AI](https://deepnote.com) - Collaborative cloud data science notebook featuring an AI copilot that writes, explains, and debugs Python and SQL blocks with schema context.
-
-* [Google Colab AI](https://google.com) - Built-in Gemini-powered coding and data science assistant inside Google Colab notebooks for code generation, DataFrame exploration, and error fixing.
+| Product | Description | Starting Paid Pricing | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| [Google Colab AI](https://google.com) | Built-in Gemini-powered coding and data science assistant inside Google Colab notebooks for code generation, DataFrame exploration, and error fixing. | **$9.99/mo** (Colab Pro; 100 compute units/mo) or **$9.99** Pay-As-You-Go (100 units) | **Forever Free:** $0/mo; dynamic non-guaranteed GPU (e.g., T4), max 12-hour session runtime, disconnects on idle. | **~$3.4T–$3.6T** market cap (~$471B TTM revenue, Alphabet) |
+| [GitHub Copilot](https://github.com) | Industry-leading AI pair programmer and coding agent offering inline autocomplete, multi-file edits, PR summaries, and CLI assistance across major IDEs. | **$10/mo** (Copilot Pro) / **$19/seat/mo** (Business) | **Forever Free:** $0/mo; basic inline code completions and Copilot Chat on GitHub.com/Mobile; excludes cloud agents and advanced models. | **~$1B+ ARR** (GitHub Copilot; backed by Microsoft) |
+| [Databricks Assistant](https://databricks.com) | Context-aware AI assistant integrated across Databricks notebooks, SQL editor, and Unity Catalog for generating SQL/Python code, fixing errors, and explaining tables. | **Included in DBU compute** (Standard/Serverless DBU usage; no separate seat fee) | **Forever Free (Non-Commercial):** Daily fair-usage serverless quota, 1× 2X-Small SQL warehouse, max 3 apps; **14-day Enterprise Trial** with **$400** in credits. | **$190B** valuation (~$7B ARR) |
+| [Snowflake Cortex / Snowflake Copilot](https://snowflake.com) | LLM-powered assistant inside Snowflake Snowsight that translates natural-language questions into SQL queries and helps refine data transformations. | **$2.00 per AI Credit** (Global Routing) / **$2.20 per AI Credit** (Regional Routing) | **30-day Free Trial:** **$400** in free platform credits (AI features require a credit card on file); Cortex Code CLI offers a **30-day trial** with **$40** in free inferences. | **~$90B–$110B** market cap (~$4.68B annual revenue) |
+| [Cursor](https://cursor.com) | AI-first code editor built on VS Code featuring Composer multi-file agents, Tab predictive edits, codebase indexing, and MCP integration. | **$8/mo** (Plus) / **$30/mo** (Premium) | **Forever Free:** $0/mo; limited usage of native Agent, Chat, and Tab completions; third-party frontier models restricted. | **$60B** acquisition valuation (~$4B ARR) |
+| [Windsurf (Codeium)](https://windsurf.com) | Agentic IDE featuring Cascade deep codebase awareness, multi-file editing, terminal command execution, and real-time collaborative flows. | **$20/mo** (Pro) / **$40/user/mo** (Teams) | **Forever Free:** $0/mo; unlimited Tab autocomplete plus a limited introductory/monthly allowance of Prompt Credits and Flow Actions. | **$1.25B–$3B** valuation (~$82M–$100M ARR) |
+| [Hex Magic](https://hex.tech) | AI data workspace assistant embedded in Hex notebooks for generating SQL/Python cells, building charts, debugging queries, and documenting analyses. | **$36/editor/mo** (Professional) / **$75/editor/mo** (Team) | **Forever Free (Community):** $0/mo; Small shared compute, max **5 published apps**, **7-day** version history, no scheduled runs, trial of Magic AI. | **$1.2B** valuation |
+| [Deepnote AI](https://deepnote.com) | Collaborative cloud data science notebook featuring an AI copilot that writes, explains, and debugs Python and SQL blocks with schema context. | Paid tiers start per-editor above Free (see Deepnote pricing) | **Forever Free:** $0/mo; up to **3 editors**, **5 active projects**, 5 GB RAM / 2 vCPU, 7-day history, ~10 AI completions & ~5 AI agent calls/mo. | **~$4.3M** est. ARR ($23.8M total funding) |
