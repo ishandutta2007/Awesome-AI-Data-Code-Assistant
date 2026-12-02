@@ -1,148 +1,94 @@
-# Awesome-AI-Data-Code-Assistant
+![Awesome AI Data & Code Assistant Banner](assets/banner.svg)
 
-# Awesome AI Data & Code Assistant [![Awesome](https://awesome.re)](https://awesome.re)
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-AI-Data-Code-Assistant/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-AI-Data-Code-Assistant?style=flat-square" alt="GitHub Stars"/></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
 
+# 🚀 Awesome AI Data & Code Assistant
 
+> **Top Open-Source AI Data & Code Assistants, Autonomous Coding Agents, Text-to-SQL Copilots, and AI Data Notebooks** 🌟 *Star this repo if you find it useful!* 🌟
 
-Top AI Data Code Assistant (Opensource) 🌟 Star if you like it! 🌟
-
-
-
-A curated list of the best open-source AI data & code assistants, IDE coding copilots, terminal autonomous coding agents, AI-powered data notebooks & SQL/BI copilots, Pandas/DataFrame generative analysis libraries, open-weights coding & SQL foundation models, and commercial SaaS AI coding & data platforms.
-
-
-
-## Contents
-
-
-
-- [Open-Source Software](#open-source-software)
-
-  - [IDE Coding Copilots & AI Code Editors](#ide-coding-copilots--ai-code-editors)
-
-  - [Terminal & Autonomous Software Engineering Agents](#terminal--autonomous-software-engineering-agents)
-
-  - [AI Data Notebooks, Text-to-SQL & BI Data Assistants](#ai-data-notebooks-text-to-sql--bi-data-assistants)
-
-  - [DataFrame, Spreadsheet & Python Data Science Copilots](#dataframe-spreadsheet--python-data-science-copilots)
-
-  - [Open-Weights Code & SQL Foundation Models](#open-weights-code--sql-foundation-models)
-
-- [SaaS / Hosted Platforms](#saas--hosted-platforms)
-
-- [Contributing](#contributing)
-
-- [License](#license)
-
-
+A curated, SEO-friendly directory of the best **open-source AI data & code assistants**, **IDE coding copilots**, **terminal autonomous software engineering agents**, **AI-powered data notebooks & Text-to-SQL / BI copilots**, **Pandas & DataFrame generative analysis libraries**, **open-weights coding & SQL foundation models**, and **commercial SaaS AI coding & data platforms**.
 
 ---
 
+## 📑 Contents
 
+- [🛠️ Open-Source Software](#️-open-source-software)
+  - [💻 IDE Coding Copilots & AI Code Editors](#-ide-coding-copilots--ai-code-editors)
+  - [🤖 Terminal & Autonomous Software Engineering Agents](#-terminal--autonomous-software-engineering-agents)
+  - [📊 AI Data Notebooks, Text-to-SQL & BI Data Assistants](#-ai-data-notebooks-text-to-sql--bi-data-assistants)
+  - [🐼 DataFrame, Spreadsheet & Python Data Science Copilots](#-dataframe-spreadsheet--python-data-science-copilots)
+  - [🧠 Open-Weights Code & SQL Foundation Models](#-open-weights-code--sql-foundation-models)
+- [☁️ SaaS / Hosted Platforms](#️-saas--hosted-platforms)
+  - [📈 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [📈 Star History](#-star-history)
+- [💖 Support](#-support)
+- [🤝 Contributing](#-contributing)
+- [📄 License](#-license)
 
-## Open-Source Software
+---
 
+## 🛠️ Open-Source Software
 
+*(Sorted by GitHub star count descending within each category)*
 
-### IDE Coding Copilots & AI Code Editors
+### 💻 IDE Coding Copilots & AI Code Editors
 
+* [Zed](https://zed.dev) [![GitHub Stars](https://img.shields.io/github/stars/zed-industries/zed?style=social&color=white)](https://github.com/zed-industries/zed/stargazers) - High-performance, multiplayer open-source code editor written in Rust with built-in AI assistant panels, inline transformations, and agentic editing.
+* [Cline](https://cline.bot) [![GitHub Stars](https://img.shields.io/github/stars/cline/cline?style=social&color=white)](https://github.com/cline/cline/stargazers) - Autonomous open-source AI coding agent for VS Code capable of creating/editing files, running terminal commands, using browsers, and connecting to MCP servers.
+* [Continue](https://continue.dev) [![GitHub Stars](https://img.shields.io/github/stars/continuedev/continue?style=social&color=white)](https://github.com/continuedev/continue/stargazers) - Leading open-source AI code assistant for VS Code and JetBrains featuring autocomplete, inline edits, codebase chat, and MCP context providers.
+* [Tabby](https://tabbyml.com) [![GitHub Stars](https://img.shields.io/github/stars/TabbyML/tabby?style=social&color=white)](https://github.com/TabbyML/tabby/stargazers) - Self-hosted open-source AI coding assistant offering repository-level context retrieval, FIM autocomplete, and an OpenAI-compatible server.
+* [Void](https://voideditor.com) [![GitHub Stars](https://img.shields.io/github/stars/voideditor/void?style=social&color=white)](https://github.com/voideditor/void/stargazers) - Open-source Cursor alternative built as a fork of VS Code with native AI autocomplete, inline diffs, and local/cloud model privacy controls.
+* [Roo Code (formerly Roo Cline)](https://roocode.com) [![GitHub Stars](https://img.shields.io/github/stars/RooCodeInc/Roo-Code?style=social&color=white)](https://github.com/RooCodeInc/Roo-Code/stargazers) - Open-source AI-powered autonomous coding agent inside VS Code with customizable modes (Architect, Code, Debug, Ask) and multi-model routing.
+* [avante.nvim](https://github.com/yetone/avante.nvim) [![GitHub Stars](https://img.shields.io/github/stars/yetone/avante.nvim?style=social&color=white)](https://github.com/yetone/avante.nvim/stargazers) - Neovim plugin designed to emulate the behavior of the Cursor AI IDE with inline code suggestions and one-click diff application.
+* [Twinny](https://github.com/rjmacarthy/twinny) [![GitHub Stars](https://img.shields.io/github/stars/rjmacarthy/twinny?style=social&color=white)](https://github.com/rjmacarthy/twinny/stargazers) - Privacy-first, open-source AI code completion and chat extension for VS Code designed for local Ollama, llama.cpp, and LM Studio servers.
 
+### 🤖 Terminal & Autonomous Software Engineering Agents
 
-* [Continue](https://continue.dev) - Leading open-source AI code assistant for VS Code and JetBrains featuring autocomplete, inline edits, codebase chat, and MCP context providers. ([Source Code](https://github.com))
+* [Claude Code](https://github.com/anthropics/claude-code) [![GitHub Stars](https://img.shields.io/github/stars/anthropics/claude-code?style=social&color=white)](https://github.com/anthropics/claude-code/stargazers) - Anthropic's agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster through natural language commands.
+* [OpenHands (formerly OpenDevin)](https://all-hands.dev) [![GitHub Stars](https://img.shields.io/github/stars/All-Hands-AI/OpenHands?style=social&color=white)](https://github.com/All-Hands-AI/OpenHands/stargazers) - Open-source platform for autonomous AI software engineering agents that write code, execute bash commands, and resolve GitHub issues.
+* [Open Interpreter](https://openinterpreter.com) [![GitHub Stars](https://img.shields.io/github/stars/OpenInterpreter/open-interpreter?style=social&color=white)](https://github.com/OpenInterpreter/open-interpreter/stargazers) - Natural-language interface for computers enabling LLMs to execute Python, SQL, R, and shell scripts locally for data analysis and automation.
+* [OpenAI Codex CLI](https://github.com/openai/codex) [![GitHub Stars](https://img.shields.io/github/stars/openai/codex?style=social&color=white)](https://github.com/openai/codex/stargazers) - Lightweight, open-source coding agent from OpenAI that runs in your terminal for reading, modifying, and executing code locally.
+* [Goose (Block)](https://block.github.io/goose/) [![GitHub Stars](https://img.shields.io/github/stars/block/goose?style=social&color=white)](https://github.com/block/goose/stargazers) - Open-source, extensible on-machine AI agent for software engineering and data workflows powered by the Model Context Protocol (MCP).
+* [Aider](https://aider.chat) [![GitHub Stars](https://img.shields.io/github/stars/Aider-AI/aider?style=social&color=white)](https://github.com/Aider-AI/aider/stargazers) - Open-source AI pair programming tool in your terminal that edits multiple files across your local Git repository with automatic commits and linting.
+* [SWE-agent](https://swe-agent.com) [![GitHub Stars](https://img.shields.io/github/stars/SWE-agent/SWE-agent?style=social&color=white)](https://github.com/SWE-agent/SWE-agent/stargazers) - Open-source agentic system from Princeton NLP that turns LLMs into software engineering agents capable of fixing real GitHub issues.
+* [Plandex](https://plandex.ai) [![GitHub Stars](https://img.shields.io/github/stars/plandex-ai/plandex?style=social&color=white)](https://github.com/plandex-ai/plandex/stargazers) - Open-source terminal-based AI coding engine built for large, multi-file tasks with cumulative diff review sandboxes.
 
-* [Cline](https://cline.bot) - Autonomous open-source AI coding agent for VS Code capable of creating/editing files, running terminal commands, using browsers, and connecting to MCP servers. ([Source Code](https://github.com))
+### 📊 AI Data Notebooks, Text-to-SQL & BI Data Assistants
 
-* [Roo Code (formerly Roo Cline)](https://roocode.com) - Open-source AI-powered autonomous coding agent inside VS Code with customizable modes (Architect, Code, Debug, Ask) and multi-model routing. ([Source Code](https://github.com))
+* [Marimo](https://marimo.io) [![GitHub Stars](https://img.shields.io/github/stars/marimo-team/marimo?style=social&color=white)](https://github.com/marimo-team/marimo/stargazers) - Reactive open-source Python notebook (Jupyter/Hex/Deepnote alternative) with built-in AI code generation, SQL cells, and interactive data apps.
+* [Vanna.AI](https://vanna.ai) [![GitHub Stars](https://img.shields.io/github/stars/vanna-ai/vanna?style=social&color=white)](https://github.com/vanna-ai/vanna/stargazers) - Open-source Python RAG framework for accurate Text-to-SQL generation across Snowflake, BigQuery, Postgres, DuckDB, and Databricks.
+* [DB-GPT](https://dbgpt.site) [![GitHub Stars](https://img.shields.io/github/stars/eosphoros-ai/DB-GPT?style=social&color=white)](https://github.com/eosphoros-ai/DB-GPT/stargazers) - Open-source AI-native data app development framework featuring Text-to-SQL, multi-agent data analysis, and GBI visualization.
+* [Wren AI](https://getwren.ai) [![GitHub Stars](https://img.shields.io/github/stars/Canner/WrenAI?style=social&color=white)](https://github.com/Canner/WrenAI/stargazers) - Open-source GenBI (Generative BI) SQL agent enabling data teams to query databases in natural language, generate charts, and model semantic layers.
+* [SQLChat](https://sqlchat.ai) [![GitHub Stars](https://img.shields.io/github/stars/sqlchat/sqlchat?style=social&color=white)](https://github.com/sqlchat/sqlchat/stargazers) - Open-source chat-based SQL client enabling natural-language database querying, schema inspection, and query optimization.
+* [Jupyter AI](https://jupyter-ai.readthedocs.io) [![GitHub Stars](https://img.shields.io/github/stars/jupyterlab/jupyter-ai?style=social&color=white)](https://github.com/jupyterlab/jupyter-ai/stargazers) - Official Jupyter extension bringing generative AI magic commands (`%%ai`), error debugging, and notebook generation to JupyterLab.
+* [Dataherald](https://dataherald.com) [![GitHub Stars](https://img.shields.io/github/stars/Dataherald/dataherald?style=social&color=white)](https://github.com/Dataherald/dataherald/stargazers) - Open-source natural-language-to-SQL engine built for enterprise question-answering over relational data warehouses.
 
-* [Void](https://voideditor.com) - Open-source Cursor alternative built as a fork of VS Code with native AI autocomplete, inline diffs, and local/cloud model privacy controls. ([Source Code](https://github.com))
+### 🐼 DataFrame, Spreadsheet & Python Data Science Copilots
 
-* [Tabby](https://tabbyml.com) - Self-hosted open-source AI coding assistant offering repository-level context retrieval, FIM autocomplete, and an OpenAI-compatible server. ([Source Code](https://github.com))
+* [PandasAI](https://pandas-ai.com) [![GitHub Stars](https://img.shields.io/github/stars/sinaptik-ai/pandas-ai?style=social&color=white)](https://github.com/sinaptik-ai/pandas-ai/stargazers) - Open-source Python library integrating generative AI into Pandas, Polars, and SQL DataFrames for conversational data exploration and charting.
+* [Data Formulator (Microsoft)](https://github.com/microsoft/data-formulator) [![GitHub Stars](https://img.shields.io/github/stars/microsoft/data-formulator?style=social&color=white)](https://github.com/microsoft/data-formulator/stargazers) - Open-source AI-powered data visualization and transformation tool from Microsoft Research combining UI interactions with natural language.
+* [LIDA (Microsoft)](https://github.com/microsoft/lida) [![GitHub Stars](https://img.shields.io/github/stars/microsoft/lida?style=social&color=white)](https://github.com/microsoft/lida/stargazers) - Open-source library for automatic generation of data visualizations and infographics using LLMs and grammar-agnostic representations.
+* [Sketch](https://github.com/approx-labs/sketch) [![GitHub Stars](https://img.shields.io/github/stars/approx-labs/sketch?style=social&color=white)](https://github.com/approx-labs/sketch/stargazers) - Open-source AI code-writing assistant for Pandas users that understands column names, data types, and summary statistics.
+* [Quadratic](https://quadratichq.com) [![GitHub Stars](https://img.shields.io/github/stars/quadratichq/quadratic?style=social&color=white)](https://github.com/quadratichq/quadratic/stargazers) - Open-source AI-powered spreadsheet combining Python, SQL, Formulas, and LLMs on an infinite canvas for data analysis.
 
-* [Zed](https://zed.dev) - High-performance, multiplayer open-source code editor written in Rust with built-in AI assistant panels, inline transformations, and agentic editing. ([Source Code](https://github.com))
+### 🧠 Open-Weights Code & SQL Foundation Models
 
-* [Twinny](https://github.com) - Privacy-first, open-source AI code completion and chat extension for VS Code designed for local Ollama, llama.cpp, and LM Studio servers.
-
-* [avante.nvim](https://github.com) - Neovim plugin designed to emulate the behavior of the Cursor AI IDE with inline code suggestions and one-click diff application.
-
-
-
-### Terminal & Autonomous Software Engineering Agents
-
-
-
-* [Aider](https://aider.chat) - Open-source AI pair programming tool in your terminal that edits multiple files across your local Git repository with automatic commits and linting. ([Source Code](https://github.com))
-
-* [OpenHands (formerly OpenDevin)](https://all-hands.dev) - Open-source platform for autonomous AI software engineering agents that write code, execute bash commands, and resolve GitHub issues. ([Source Code](https://github.com))
-
-* [SWE-agent](https://swe-agent.com) - Open-source agentic system from Princeton NLP that turns LLMs into software engineering agents capable of fixing real GitHub issues. ([Source Code](https://github.com))
-
-* [Goose (Block)](https://github.io) - Open-source, extensible on-machine AI agent for software engineering and data workflows powered by the Model Context Protocol (MCP). ([Source Code](https://github.com))
-
-* [Plandex](https://plandex.ai) - Open-source terminal-based AI coding engine built for large, multi-file tasks with cumulative diff review sandboxes. ([Source Code](https://github.com))
-
-* [Open Interpreter](https://openinterpreter.com) - Natural-language interface for computers enabling LLMs to execute Python, SQL, R, and shell scripts locally for data analysis and automation. ([Source Code](https://github.com))
-
-
-
-### AI Data Notebooks, Text-to-SQL & BI Data Assistants
-
-
-
-* [Marimo](https://marimo.io) - Reactive open-source Python notebook (Jupyter/Hex/Deepnote alternative) with built-in AI code generation, SQL cells, and interactive data apps. ([Source Code](https://github.com))
-
-* [Jupyter AI](https://readthedocs.io) - Official Jupyter extension bringing generative AI magic commands (`%%ai`), error debugging, and notebook generation to JupyterLab. ([Source Code](https://github.com))
-
-* [Wren AI](https://getwren.ai) - Open-source GenBI (Generative BI) SQL agent enabling data teams to query databases in natural language, generate charts, and model semantic layers. ([Source Code](https://github.com))
-
-* [Vanna.AI](https://vanna.ai) - Open-source Python RAG framework for accurate Text-to-SQL generation across Snowflake, BigQuery, Postgres, DuckDB, and Databricks. ([Source Code](https://github.com))
-
-* [Dataherald](https://dataherald.com) - Open-source natural-language-to-SQL engine built for enterprise question-answering over relational data warehouses. ([Source Code](https://github.com))
-
-* [DB-GPT](https://dbgpt.site) - Open-source AI-native data app development framework featuring Text-to-SQL, multi-agent data analysis, and GBI visualization. ([Source Code](https://github.com))
-
-* [SQLChat](https://sqlchat.ai) - Open-source chat-based SQL client enabling natural-language database querying, schema inspection, and query optimization. ([Source Code](https://github.com))
-
-
-
-### DataFrame, Spreadsheet & Python Data Science Copilots
-
-
-
-* [PandasAI](https://pandas-ai.com) - Open-source Python library integrating generative AI into Pandas, Polars, and SQL DataFrames for conversational data exploration and charting. ([Source Code](https://github.com))
-
-* [Data Formulator (Microsoft)](https://github.com) - Open-source AI-powered data visualization and transformation tool from Microsoft Research combining UI interactions with natural language.
-
-* [Quadratic](https://quadratichq.com) - Open-source AI-powered spreadsheet combining Python, SQL, Formulas, and LLMs on an infinite canvas for data analysis. ([Source Code](https://github.com))
-
-* [Sketch](https://github.com) - Open-source AI code-writing assistant for Pandas users that understands column names, data types, and summary statistics.
-
-* [LIDA (Microsoft)](https://github.com) - Open-source library for automatic generation of data visualizations and infographics using LLMs and grammar-agnostic representations.
-
-
-
-### Open-Weights Code & SQL Foundation Models
-
-
-
-* [Qwen2.5-Coder (Alibaba)](https://github.com) - State-of-the-art family of open-weights code generation, completion, and debugging models ranging from 0.5B to 32B parameters.
-
-* [DeepSeek-Coder-V2](https://github.com) - Open-source Mixture-of-Experts (MoE) code language model matching frontier proprietary models in coding and math reasoning.
-
+* [Qwen2.5-Coder (Alibaba)](https://github.com/QwenLM/Qwen2.5-Coder) [![GitHub Stars](https://img.shields.io/github/stars/QwenLM/Qwen2.5-Coder?style=social&color=white)](https://github.com/QwenLM/Qwen2.5-Coder/stargazers) - State-of-the-art family of open-weights code generation, completion, and debugging models ranging from 0.5B to 32B parameters.
+* [DeepSeek-Coder-V2](https://github.com/deepseek-ai/DeepSeek-Coder-V2) [![GitHub Stars](https://img.shields.io/github/stars/deepseek-ai/DeepSeek-Coder-V2?style=social&color=white)](https://github.com/deepseek-ai/DeepSeek-Coder-V2/stargazers) - Open-source Mixture-of-Experts (MoE) code language model matching frontier proprietary models in coding and math reasoning.
+* [SQLCoder (Defog)](https://github.com/defog-ai/sqlcoder) [![GitHub Stars](https://img.shields.io/github/stars/defog-ai/sqlcoder?style=social&color=white)](https://github.com/defog-ai/sqlcoder/stargazers) - Specialized open-weights Text-to-SQL language models fine-tuned to outperform general models on analytical SQL queries.
+* [StarCoder2 (BigCode)](https://github.com/bigcode-project/starcoder2) [![GitHub Stars](https://img.shields.io/github/stars/bigcode-project/starcoder2?style=social&color=white)](https://github.com/bigcode-project/starcoder2/stargazers) - Transparently trained open-weights code LLMs developed by ServiceNow, Hugging Face, and NVIDIA.
 * [Codestral (Mistral AI)](https://mistral.ai) - Open-weights generative model explicitly designed for code generation, fill-in-the-middle (FIM), and repository-level reasoning across 80+ languages.
 
-* [StarCoder2 (BigCode)](https://github.com) - Transparently trained open-weights code LLMs developed by ServiceNow, Hugging Face, and NVIDIA.
-
-* [SQLCoder (Defog)](https://github.com) - Specialized open-weights Text-to-SQL language models fine-tuned to outperform general models on analytical SQL queries.
-
-
-
 ---
 
+## ☁️ SaaS / Hosted Platforms
 
-
-## SaaS / Hosted Platforms
-
-### Sector Overview & Market Dynamics
+### 📈 Sector Overview & Market Dynamics
 
 The global AI coding and data assistant market is estimated at **$8.4B–$11.2B in 2026** (within a broader $7B–$18.6B enterprise AI assistant market), growing at ~25%–31% CAGR. The sector exhibits a **hybrid structure**: foundational models and enterprise distribution are **concentrated** among major hyperscalers and incumbents (Microsoft/GitHub, Google, Databricks, Snowflake), while the application and agentic IDE layer remains **moderately fragmented**, with fast-growing challengers like Cursor and Windsurf capturing significant developer mindshare.
 
@@ -156,3 +102,30 @@ The global AI coding and data assistant market is estimated at **$8.4B–$11.2B 
 | [Windsurf (Codeium)](https://windsurf.com) | Agentic IDE featuring Cascade deep codebase awareness, multi-file editing, terminal command execution, and real-time collaborative flows. | **$20/mo** (Pro) / **$40/user/mo** (Teams) | **Forever Free:** $0/mo; unlimited Tab autocomplete plus a limited introductory/monthly allowance of Prompt Credits and Flow Actions. | **$1.25B–$3B** valuation (~$82M–$100M ARR) |
 | [Hex Magic](https://hex.tech) | AI data workspace assistant embedded in Hex notebooks for generating SQL/Python cells, building charts, debugging queries, and documenting analyses. | **$36/editor/mo** (Professional) / **$75/editor/mo** (Team) | **Forever Free (Community):** $0/mo; Small shared compute, max **5 published apps**, **7-day** version history, no scheduled runs, trial of Magic AI. | **$1.2B** valuation |
 | [Deepnote AI](https://deepnote.com) | Collaborative cloud data science notebook featuring an AI copilot that writes, explains, and debugs Python and SQL blocks with schema context. | Paid tiers start per-editor above Free (see Deepnote pricing) | **Forever Free:** $0/mo; up to **3 editors**, **5 active projects**, 5 GB RAM / 2 vCPU, 7-day history, ~10 AI completions & ~5 AI agent calls/mo. | **~$4.3M** est. ARR ($23.8M total funding) |
+
+---
+
+## 📈 Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-AI-Data-Code-Assistant&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-AI-Data-Code-Assistant&type=date&legend=top-left)
+
+---
+
+## 💖 Support
+
+Thank you for visiting **Awesome AI Data & Code Assistant**! 🙏  
+If you found this curated list helpful:
+- ⭐ **Star** this repository to help others discover it
+- 🍴 **Fork** it to customize your own toolkit
+- 📢 **Share** it with your team and developer community
+- ☕ **Buy me a coffee / Sponsor** on [GitHub Sponsors](https://github.com/sponsors/ishandutta2007)
+
+---
+
+## 🤝 Contributing
+
+Contributions are welcome! Please feel free to submit a Pull Request or open an Issue to add new open-source AI data & code assistants, update star counts, or improve descriptions.
+
+## 📄 License
+
+This project is licensed under the MIT License.
